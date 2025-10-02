@@ -1,0 +1,37 @@
+{
+  "orderID": "ab1235xc",
+  "customerID": "1234567890",
+  "deliveryAddress": {
+    "zip": "54321",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "country_iso": "SE",
+    "phone": "+46701234567",
+    "email": "myemail@test.se"
+  },
+  "billingAddress": {
+    "zip": "54322",
+    "city": "Malmö",
+    "country": "Sweden",
+    "country_iso": "SE",
+    "phone": "+46701234567",
+    "email": "myotheremail@test.se"
+  },
+  "orderItems": [
+    {
+      "productID": "1234567891",
+      "productAttributes": ["Std330", "bpani"],
+      "quantity": 12320
+    },
+    {
+      "productID": "1234567892",
+      "productAttributes": ["Std440", "bpani"],
+      "quantity": 6000
+    },
+    {
+      "productID": "1234567893",
+      "productAttributes": ["epoxy", "Slm250"],
+      "quantity": 2000
+    }
+  ]
+}
